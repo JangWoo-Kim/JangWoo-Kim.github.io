@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://jangwoo-kim.github.io/sitemap.xml
+Sitemap: https://jangwoo-kim.github.io/sitemap.txt
