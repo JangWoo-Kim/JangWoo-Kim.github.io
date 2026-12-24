@@ -9,7 +9,6 @@ https://jangwoo-kim.github.io/item/965.html
 https://jangwoo-kim.github.io/item/1723.html
 https://jangwoo-kim.github.io/item/1429.html
 https://jangwoo-kim.github.io/item/1821.html
-https://jangwoo-kim.github.io/item/1380.html
 https://jangwoo-kim.github.io/item/1809.html
 https://jangwoo-kim.github.io/item/1600.html
 https://jangwoo-kim.github.io/item/1189.html
@@ -45,7 +44,6 @@ https://jangwoo-kim.github.io/item/292.html
 https://jangwoo-kim.github.io/item/977.html
 https://jangwoo-kim.github.io/item/966.html
 https://jangwoo-kim.github.io/item/523.html
-https://jangwoo-kim.github.io/item/1701.html
 https://jangwoo-kim.github.io/item/1527.html
 https://jangwoo-kim.github.io/item/1526.html
 https://jangwoo-kim.github.io/item/1053.html
@@ -77,7 +75,6 @@ https://jangwoo-kim.github.io/item/1742.html
 https://jangwoo-kim.github.io/item/1303.html
 https://jangwoo-kim.github.io/item/217.html
 https://jangwoo-kim.github.io/item/1615.html
-https://jangwoo-kim.github.io/item/1712.html
 https://jangwoo-kim.github.io/item/1564.html
 https://jangwoo-kim.github.io/item/902.html
 https://jangwoo-kim.github.io/item/1319.html
@@ -119,7 +116,6 @@ https://jangwoo-kim.github.io/item/237.html
 https://jangwoo-kim.github.io/item/553.html
 https://jangwoo-kim.github.io/item/999.html
 https://jangwoo-kim.github.io/item/238.html
-https://jangwoo-kim.github.io/item/1779.html
 https://jangwoo-kim.github.io/item/1825.html
 https://jangwoo-kim.github.io/item/1324.html
 https://jangwoo-kim.github.io/item/1219.html
@@ -147,7 +143,6 @@ https://jangwoo-kim.github.io/item/1535.html
 https://jangwoo-kim.github.io/item/1536.html
 https://jangwoo-kim.github.io/item/1555.html
 https://jangwoo-kim.github.io/item/1296.html
-https://jangwoo-kim.github.io/item/1557.html
 https://jangwoo-kim.github.io/item/1541.html
 https://jangwoo-kim.github.io/item/1542.html
 https://jangwoo-kim.github.io/item/1551.html
@@ -251,4 +246,5 @@ https://jangwoo-kim.github.io/rounds/2026-10-23.html
 https://jangwoo-kim.github.io/rounds/2026-11-06.html
 https://jangwoo-kim.github.io/rounds/2026-11-20.html
 https://jangwoo-kim.github.io/rounds/2026-12-04.html
+https://jangwoo-kim.github.io/rounds/2026-12-18.html
 https://jangwoo-kim.github.io/kimjang.html
